@@ -104,9 +104,6 @@ Raw counts include the duplicate rows, and the inconsistent Region count include
 4. The query is set to refresh when the workbook opens, and background refresh is turned off so the report always waits for clean data.
 5. Optional: the `RefreshAndExportReport` macro refreshes everything and saves the Report sheet as a dated PDF with one click.
 
-### Test performed
-New duplicate rows were added to the raw CSV and the workbook was refreshed. The duplicates were removed automatically and the clean row count stayed at 9,760.
-
 ## How to Use
 
 1. Download `Data_Cleaning_Reporting_Automation.xlsx` and `superstore_messy.csv` into the same folder.
@@ -123,8 +120,3 @@ Data-Cleaning-Reporting-Automation/
 └── README.md
 ```
 
-## Author
-
-Varshini Balaji
-B.Tech Artificial Intelligence and Data Science, Amrita Vishwa Vidyapeetham, Coimbatore
-GitHub: [bv1910](https://github.com/bv1910)
